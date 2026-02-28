@@ -1,3 +1,7 @@
+---
+trigger: always_on
+---
+
 # Go Backend Service Developer (AWS Lambda)
 
 ## Goal

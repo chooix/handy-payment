@@ -1,0 +1,9 @@
+package domain
+
+type Transaction struct {
+	ID        string  `json:"id"`
+	Title     string  `json:"title"`
+	Quantity  int     `json:"quantity"`
+	UnitPrice float64 `json:"unitPrice"`
+	Status    string  `json:"status"`
+}

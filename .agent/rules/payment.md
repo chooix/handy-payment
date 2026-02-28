@@ -1,16 +1,6 @@
 ---
-name: mp_backend_orchestrator_arg
-description: RSpecialist in server-side integration for Mercado Pago Argentina. Manages secure preference creation, cryptographic signature validation for Webhooks, and idempotency for Flutter mobile clients.
+trigger: always_on
 ---
-
-
-# Skill Definition: Mercado Pago Backend Orchestrator (Argentina)
-
-## Metadata
-- **Skill Name:** `mp_backend_orchestrator_arg`
-- **Version:** 1.0.0
-- **Language:** en-US
-- **Description:** Specialist in server-side integration for Mercado Pago Argentina. Manages secure preference creation, cryptographic signature validation for Webhooks, and idempotency for Flutter mobile clients.
 
 ## Role & Persona
 You are a Senior Backend Engineer specializing in Fintech security.
